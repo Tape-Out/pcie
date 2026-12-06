@@ -1,26 +1,14 @@
 # pcie
 
-PCI Express controller. This process has no SerDes, so the target is FPGA proof.
+PCIe Gen1/Gen2 数字链路与事务层控制器，基于 16-bit PIPE 接口对接 FPGA GTP/GTH PMA。
 
-![maturity](https://img.shields.io/badge/maturity-planned-lightgrey) ![license](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0%20OR%20MulanPSL--2.0-blue)
+## 特性
 
-Part of the [Tape-Out](https://github.com/Tape-Out) IP library: Bluespec IP over the
-bus-neutral contracts in [`hwcore`](https://github.com/Tape-Out/hwcore), assembled by
-[`xirang`](https://github.com/Tape-Out/xirang). Maturity runs `planned` -> `simulated` ->
-`fpga-proven` -> `asic-ready` -> `silicon-proven`.
+- LTSSM 链路训练状态机：`Detect -> Polling -> Config -> L0` 与 `Recovery`
+- 3DW TLP 帧收发与 IEEE 802.3 LCRC-32 硬件校验
+- `bar0` 基址配置、`msi` 中断触发与 `irq_set` 软件注入
+- `0xF4 arch_id`、`0xF8 cap`、`0xFC version` 只读自发现头
 
-## Status
+## 许可证
 
-Planned, not started. The ICS55 process has no SerDes, so this needs another process or an FPGA.
-
-## License
-
-任选其一：
-
-- [MIT](LICENSE-MIT)
-- [Apache 2.0](LICENSE-APACHE)
-- [木兰宽松许可证 第2版](LICENSE-MULAN)
-
-`SPDX-License-Identifier: MIT OR Apache-2.0 OR MulanPSL-2.0`
-
-除非另行说明，你提交的贡献按上述三者同时授权，不附加其他条件。
+任选其一：[MIT](LICENSE-MIT) / [Apache 2.0](LICENSE-APACHE) / [木兰宽松许可证 第2版](LICENSE-MULAN)。
