@@ -5,8 +5,8 @@
   "design_name": "pcie",
   "description": "",
   "root_path": "/tmp/syn",
-  "created_at": "2026-12-06T20:15:23.341929+00:00",
-  "updated_at": "2026-12-06T20:15:23.341929+00:00",
+  "created_at": "2026-12-06T20:48:16.652181+00:00",
+  "updated_at": "2026-12-06T20:48:16.652181+00:00",
   "base_design": {
     "pdk": "ics55",
     "pdk_root": "/home/runner/.local/share/ecc/pdks/icsprout55/v1.10.102",
@@ -44,8 +44,8 @@
       "start_step": "Synth",
       "end_step": "Synth",
       "status": "success",
-      "created_at": "2026-12-06T20:15:23.341929+00:00",
-      "updated_at": "2026-12-06T20:15:56.084086+00:00",
+      "created_at": "2026-12-06T20:48:16.652181+00:00",
+      "updated_at": "2026-12-06T20:48:56.188903+00:00",
       "parameter_patch": {},
       "metrics_summary": {},
       "step_metrics": {}
